@@ -1,1 +1,1 @@
-Welcome to the CoderChat wiki!
+CoderChatは、「会話して学ぼう」をモットーにしたプログラミング学習のソーシャルサービスです。
